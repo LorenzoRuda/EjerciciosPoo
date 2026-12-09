@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="Ejercicio11/src"/>
+	<classpathentry kind="src" path="Ejercicio12/src"/>
+	<classpathentry kind="src" path="Ejercicio14/src"/>
+	<classpathentry kind="src" path="Ejercicio17/src"/>
+	<classpathentry kind="src" path="Ejercicio18/src"/>
+	<classpathentry kind="src" path="Ejercicio20/src"/>
+	<classpathentry kind="src" path="ejercicio21/src"/>
+	<classpathentry kind="src" path="Ejercicio4/src"/>
+	<classpathentry kind="src" path="Ejercicio5/src"/>
+	<classpathentry kind="src" path="Ejercicio7/src"/>
+	<classpathentry kind="src" path="Ejercicio8/src"/>
+	<classpathentry kind="src" path="Ejercicio9/src"/>
+	<classpathentry kind="src" path="EjercicioComposicion/src"/>
+	<classpathentry kind="src" path="HerenciaComposicion/src"/>
+	<classpathentry kind="src" path="producto/src"/>
+	<classpathentry kind="src" path="TestPelicula/src"/>
+	<classpathentry kind="output" path="Ejercicio11/out/production/Ejercicio11"/>
+</classpath>
